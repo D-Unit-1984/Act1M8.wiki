@@ -3,7 +3,7 @@ Welcome to the Act1M8 wiki!
 
 Learn how to install Act1M8
 
-https://www.youtube.com/embed/AaDeawwKWyM
+https://youtu.be/OWfL9qJbCEo
 
 Download now!
 
